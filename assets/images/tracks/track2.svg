@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768" viewBox="0 0 1024 768">
+  <!-- Background -->
+  <rect width="1024" height="768" fill="#663333" />
+  
+  <!-- Track outline - more complex shape for track 2 -->
+  <path d="M200,200 L800,200 L800,400 C800,450 750,500 700,500 L500,500 C450,500 400,550 400,600 L200,600 Z" 
+        fill="#666666" stroke="#ffffff" stroke-width="4" stroke-dasharray="10,10" />
+  
+  <!-- Track inner area -->
+  <path d="M250,250 L750,250 L750,400 C750,425 725,450 700,450 L500,450 C425,450 350,525 350,600 L250,600 Z" 
+        fill="#663333" />
+  
+  <!-- Start/Finish line -->
+  <path d="M200,220 L250,220" stroke="#ffffff" stroke-width="10" />
+  <path d="M200,230 L250,230" stroke="#000000" stroke-width="10" />
+  <path d="M200,240 L250,240" stroke="#ffffff" stroke-width="10" />
+  <path d="M200,250 L250,250" stroke="#000000" stroke-width="10" />
+  
+  <!-- Checkpoints -->
+  <path d="M500,200 L500,250" stroke="#ffcc00" stroke-width="2" stroke-dasharray="5,5" />
+  <path d="M800,300 L750,300" stroke="#ffcc00" stroke-width="2" stroke-dasharray="5,5" />
+  <path d="M600,500 L600,450" stroke="#ffcc00" stroke-width="2" stroke-dasharray="5,5" />
+  <path d="M350,600 L350,550" stroke="#ffcc00" stroke-width="2" stroke-dasharray="5,5" />
+  
+  <!-- Obstacles -->
+  <circle cx="400" cy="300" r="20" fill="#cc3333" />
+  <circle cx="700" cy="300" r="20" fill="#cc3333" />
+  <circle cx="600" cy="400" r="20" fill="#cc3333" />
+  <circle cx="300" cy="500" r="20" fill="#cc3333" />
+  
+  <!-- Track details - outer edge -->
+  <path d="M200,200 L800,200" stroke="#ffffff" stroke-width="2" />
+  <path d="M800,200 L800,400" stroke="#ffffff" stroke-width="2" />
+  <path d="M800,400 C800,450 750,500 700,500" stroke="#ffffff" stroke-width="2" />
+  <path d="M700,500 L500,500" stroke="#ffffff" stroke-width="2" />
+  <path d="M500,500 C450,500 400,550 400,600" stroke="#ffffff" stroke-width="2" />
+  <path d="M400,600 L200,600" stroke="#ffffff" stroke-width="2" />
+  <path d="M200,600 L200,200" stroke="#ffffff" stroke-width="2" />
+  
+  <!-- Track details - inner edge -->
+  <path d="M250,250 L750,250" stroke="#ffffff" stroke-width="2" />
+  <path d="M750,250 L750,400" stroke="#ffffff" stroke-width="2" />
+  <path d="M750,400 C750,425 725,450 700,450" stroke="#ffffff" stroke-width="2" />
+  <path d="M700,450 L500,450" stroke="#ffffff" stroke-width="2" />
+  <path d="M500,450 C425,450 350,525 350,600" stroke="#ffffff" stroke-width="2" />
+  <path d="M350,600 L250,600" stroke="#ffffff" stroke-width="2" />
+  <path d="M250,600 L250,250" stroke="#ffffff" stroke-width="2" />
+  
+  <!-- Track name -->
+  <text x="500" y="100" font-family="Arial" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">Mountain Pass</text>
+</svg>

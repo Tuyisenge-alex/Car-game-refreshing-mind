@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="200" viewBox="0 0 100 200">
+  <!-- Car body - Racer (Yellow) -->
+  <path d="M20,40 L10,70 L10,140 L90,140 L90,70 L80,40 Z" fill="#ffcc00" stroke="#000000" stroke-width="2" />
+  
+  <!-- Windows -->
+  <path d="M30,50 L30,80 L70,80 L70,50 Z" fill="#99ccff" stroke="#000000" stroke-width="1" />
+  
+  <!-- Headlights -->
+  <rect x="15" y="45" width="10" height="5" rx="2" ry="2" fill="#ffffff" stroke="#000000" stroke-width="1" />
+  <rect x="75" y="45" width="10" height="5" rx="2" ry="2" fill="#ffffff" stroke="#000000" stroke-width="1" />
+  
+  <!-- Taillights -->
+  <rect x="15" y="130" width="10" height="5" fill="#ff0000" stroke="#000000" stroke-width="1" />
+  <rect x="75" y="130" width="10" height="5" fill="#ff0000" stroke="#000000" stroke-width="1" />
+  
+  <!-- Wheels -->
+  <circle cx="25" cy="170" r="15" fill="#333333" stroke="#000000" stroke-width="2" />
+  <circle cx="75" cy="170" r="15" fill="#333333" stroke="#000000" stroke-width="2" />
+  <circle cx="25" cy="170" r="5" fill="#666666" />
+  <circle cx="75" cy="170" r="5" fill="#666666" />
+  
+  <!-- Details -->
+  <rect x="35" y="100" width="30" height="5" fill="#000000" />
+  <path d="M10,90 L90,90" stroke="#000000" stroke-width="1" />
+  <path d="M10,110 L90,110" stroke="#000000" stroke-width="1" />
+  <path d="M10,120 L90,120" stroke="#000000" stroke-width="1" />
+  
+  <!-- Racing number -->
+  <circle cx="50" cy="65" r="15" fill="#ffffff" stroke="#000000" stroke-width="1" />
+  <text x="50" y="70" font-family="Arial" font-size="16" font-weight="bold" fill="#000000" text-anchor="middle">3</text>
+  
+  <!-- Front spoiler -->
+  <path d="M10,70 L0,75 L0,85 L10,90 Z" fill="#ffcc00" stroke="#000000" stroke-width="1" />
+  <path d="M90,70 L100,75 L100,85 L90,90 Z" fill="#ffcc00" stroke="#000000" stroke-width="1" />
+  
+  <!-- Racing stripes -->
+  <path d="M40,40 L40,140" stroke="#000000" stroke-width="4" />
+  <path d="M60,40 L60,140" stroke="#000000" stroke-width="4" />
+</svg>

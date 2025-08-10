@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    max-width: 1024px;
+    max-height: 768px;
+}
+
+#game-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Responsive design for different screen sizes */
+@media (max-width: 768px) {
+    #game-container {
+        max-width: 100%;
+        max-height: 100%;
+    }
+}
+
+/* Game UI elements */
+.ui-button {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.ui-button:hover {
+    background-color: #45a049;
+}
+
+.car-select-item, .track-select-item {
+    cursor: pointer;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.car-select-item.selected, .track-select-item.selected {
+    border-color: #ffcc00;
+    background-color: rgba(255, 204, 0, 0.2);
+}

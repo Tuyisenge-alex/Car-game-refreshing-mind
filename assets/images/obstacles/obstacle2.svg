@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <!-- Obstacle 2: Road Barrier -->
+  <rect x="10" y="20" width="40" height="20" fill="#FF4D4D" />
+  <!-- Stripes -->
+  <rect x="15" y="25" width="5" height="10" fill="#FFFFFF" />
+  <rect x="25" y="25" width="5" height="10" fill="#FFFFFF" />
+  <rect x="35" y="25" width="5" height="10" fill="#FFFFFF" />
+  <!-- Base -->
+  <rect x="15" y="40" width="30" height="5" fill="#888888" />
+  <rect x="20" y="45" width="20" height="5" fill="#666666" />
+</svg>

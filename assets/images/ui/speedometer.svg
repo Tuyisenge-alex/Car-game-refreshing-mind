@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <!-- Speedometer background -->
+  <circle cx="75" cy="75" r="70" fill="#222222" stroke="#444444" stroke-width="2" />
+  
+  <!-- Speedometer outer ring -->
+  <circle cx="75" cy="75" r="65" fill="none" stroke="#666666" stroke-width="3" />
+  
+  <!-- Speedometer inner circle -->
+  <circle cx="75" cy="75" r="55" fill="#111111" stroke="#333333" stroke-width="1" />
+  
+  <!-- Speed markings -->
+  <!-- 0 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="2" transform="rotate(180 75 75)" />
+  <text x="75" y="95" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">0</text>
+  
+  <!-- 50 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(225 75 75)" />
+  <text x="45" y="45" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">50</text>
+  
+  <!-- 100 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(270 75 75)" />
+  <text x="30" y="75" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">100</text>
+  
+  <!-- 150 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(315 75 75)" />
+  <text x="45" y="105" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">150</text>
+  
+  <!-- 200 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(0 75 75)" />
+  <text x="75" y="120" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">200</text>
+  
+  <!-- 250 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(45 75 75)" />
+  <text x="105" y="105" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">250</text>
+  
+  <!-- 300 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(90 75 75)" />
+  <text x="120" y="75" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">300</text>
+  
+  <!-- 350 km/h -->
+  <line x1="75" y1="75" x2="75" y2="25" stroke="#ffffff" stroke-width="1" transform="rotate(135 75 75)" />
+  <text x="105" y="45" font-family="Arial" font-size="8" fill="#ffffff" text-anchor="middle">350</text>
+  
+  <!-- Speed zones -->
+  <path d="M75,75 L75,25 A50,50 0 0,1 125,75 Z" fill="#00cc00" fill-opacity="0.2" transform="rotate(270 75 75)" />
+  <path d="M75,75 L125,75 A50,50 0 0,1 75,125 Z" fill="#ffcc00" fill-opacity="0.2" />
+  <path d="M75,75 L75,125 A50,50 0 0,1 25,75 Z" fill="#ff3333" fill-opacity="0.2" transform="rotate(90 75 75)" />
+  
+  <!-- Center point -->
+  <circle cx="75" cy="75" r="5" fill="#cccccc" stroke="#ffffff" stroke-width="1" />
+  
+  <!-- Speedometer text -->
+  <text x="75" y="50" font-family="Arial" font-size="10" fill="#ffffff" text-anchor="middle">km/h</text>
+</svg>

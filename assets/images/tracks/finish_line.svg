@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="50" viewBox="0 0 150 50">
+  <!-- Finish line pattern -->
+  <rect width="150" height="50" fill="#000000" />
+  
+  <!-- Checkered pattern -->
+  <pattern id="checkerPattern" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(0)">
+    <rect width="10" height="10" fill="#ffffff" />
+    <rect x="10" y="10" width="10" height="10" fill="#ffffff" />
+    <rect x="0" y="10" width="10" height="10" fill="#000000" />
+    <rect x="10" y="0" width="10" height="10" fill="#000000" />
+  </pattern>
+  
+  <rect width="150" height="50" fill="url(#checkerPattern)" />
+  
+  <!-- Border -->
+  <rect width="150" height="50" fill="none" stroke="#ffffff" stroke-width="2" />
+  
+  <!-- Text -->
+  <text x="75" y="30" font-family="Arial" font-size="12" font-weight="bold" fill="#ff0000" text-anchor="middle">FINISH</text>
+</svg>

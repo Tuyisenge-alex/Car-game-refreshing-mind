@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Track2 Collision Map -->
+  <path d="M150,100 L650,100 L650,500 L150,500 Z" fill="none" stroke="#FF0000" stroke-width="10" />
+  <!-- Inner track boundary with more complex shape for Mountain Pass -->
+  <path d="M250,200 C300,180 350,250 400,200 C450,150 500,220 550,200 L550,400 C500,380 450,450 400,400 C350,350 300,420 250,400 Z" fill="none" stroke="#FF0000" stroke-width="10" />
+</svg>

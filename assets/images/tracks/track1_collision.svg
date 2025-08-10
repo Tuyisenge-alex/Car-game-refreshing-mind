@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Track1 Collision Map -->
+  <path d="M200,100 L600,100 L600,500 L200,500 Z" fill="none" stroke="#FF0000" stroke-width="10" />
+  <!-- Inner track boundary -->
+  <path d="M300,200 L500,200 L500,400 L300,400 Z" fill="none" stroke="#FF0000" stroke-width="10" />
+</svg>

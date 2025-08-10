@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <!-- Background -->
+  <rect width="300" height="200" fill="#336633" />
+  
+  <!-- Track outline - simplified for preview -->
+  <path d="M50,50 L250,50 L250,150 L50,150 Z" fill="#666666" stroke="#ffffff" stroke-width="2" stroke-dasharray="5,5" />
+  
+  <!-- Track inner area -->
+  <path d="M70,70 L230,70 L230,130 L70,130 Z" fill="#336633" />
+  
+  <!-- Start/Finish line -->
+  <path d="M50,60 L70,60" stroke="#ffffff" stroke-width="4" />
+  
+  <!-- Track details -->
+  <path d="M50,50 L250,50" stroke="#ffffff" stroke-width="1" />
+  <path d="M250,50 L250,150" stroke="#ffffff" stroke-width="1" />
+  <path d="M250,150 L50,150" stroke="#ffffff" stroke-width="1" />
+  <path d="M50,150 L50,50" stroke="#ffffff" stroke-width="1" />
+  
+  <path d="M70,70 L230,70" stroke="#ffffff" stroke-width="1" />
+  <path d="M230,70 L230,130" stroke="#ffffff" stroke-width="1" />
+  <path d="M230,130 L70,130" stroke="#ffffff" stroke-width="1" />
+  <path d="M70,130 L70,70" stroke="#ffffff" stroke-width="1" />
+  
+  <!-- Track name -->
+  <text x="150" y="30" font-family="Arial" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Sunset Circuit</text>
+  
+  <!-- Difficulty indicator -->
+  <text x="150" y="180" font-family="Arial" font-size="12" fill="#00ff00" text-anchor="middle">Easy</text>
+</svg>

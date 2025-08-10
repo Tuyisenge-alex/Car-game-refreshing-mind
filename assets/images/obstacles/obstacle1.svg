@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <!-- Obstacle 1: Oil Slick -->
+  <circle cx="25" cy="25" r="20" fill="#333333" />
+  <ellipse cx="25" cy="25" rx="18" ry="10" fill="#111111" />
+  <ellipse cx="25" cy="25" rx="15" ry="8" fill="#000000" />
+  <!-- Oil shine effect -->
+  <ellipse cx="20" cy="20" rx="5" ry="3" fill="#666666" opacity="0.7" />
+  <ellipse cx="30" cy="30" rx="3" ry="2" fill="#666666" opacity="0.5" />
+</svg>
